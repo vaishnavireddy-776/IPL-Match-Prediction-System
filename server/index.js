@@ -5,7 +5,7 @@ const bcrypt = require('bcrypt');
 const dotenv = require('dotenv');
 const session = require("express-session");
 const UserModel= require("./model/User")
-
+     
 
 dotenv.config();
 const app = express()
@@ -139,4 +139,4 @@ app.post("/check-email", async (req, res) => {
     } catch (error) {
         res.status(500).json({ error: error.message });
     }
-});
+});       
